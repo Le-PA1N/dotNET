@@ -23,6 +23,7 @@ namespace VolchukRazorGames.Models
                     new Game
                     {
                         Title = "Tike",
+                        Genre = "FPS",
                         HourCount = 111,
                         LastPlayed = DateTime.Parse("1999-2-12"),
                         AchievementsTotal = 111,
@@ -33,6 +34,7 @@ namespace VolchukRazorGames.Models
                     new Game
                     {
                         Title = "Tike1",
+                        Genre = "FPS",
                         HourCount = 2,
                         LastPlayed = DateTime.Parse("1999-2-12"),
                         AchievementsTotal = 100000,
@@ -42,6 +44,7 @@ namespace VolchukRazorGames.Models
                     new Game
                     {
                         Title = "Michael jackson",
+                        Genre = "Rythm",
                         HourCount = 61,
                         LastPlayed = DateTime.Parse("1999-2-12"),
                         AchievementsTotal = 135,
@@ -52,6 +55,7 @@ namespace VolchukRazorGames.Models
                     new Game
                     {
                         Title = "TABG",
+                        Genre = "BattleGround",
                         HourCount = 666,
                         LastPlayed = DateTime.Parse("1999-2-12"),
                         AchievementsTotal = 1,

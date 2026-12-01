@@ -1,0 +1,61 @@
+﻿@page
+@model VolchukRazorGames.Pages.Catalog.IndexModel
+@{
+    ViewData["Title"] = "Назва гри";
+}
+
+
+<h1 class="mb-3">@ViewData["Title"]</h1>
+
+
+<form method="get" class="row g-2 mb-3">
+    <div class="col-12 col-sm-8 col-md-6">
+        <input name="q" value="@Model.q" class="form-control" placeholder="Пошук за назвою..." />
+    </div>
+    <div class="col">
+        <button class="btn btn-primary">Знайти</button>
+        <a class="btn btn-outline-secondary" asp-page="./Index">Скинути</a>
+    </div>
+</form>
+
+
+@if (Model.Games.Count == 0)
+{
+    <div class="alert alert-info">Нічого не знайдено.</div>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+        @foreach (var m in Model.Games)
+        {
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="~/images/placeholder-poster.svg"
+                         class="card-img-top"
+                         alt="Постер @m.Title"
+                         style="object-fit:cover; aspect-ratio:2/3;" />
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title mb-1">@m.Title</h5>
+                        <div class="text-muted small">@m.Genre</div>
+                        <div class="mt-2 small">
+                            Останній раз зіграно:
+                            <strong>@m.LastPlayed.ToString("yyyy-MM-dd")</strong>
+                        </div>
+                        @* Якщо у моделі є Price *@
+                        @if (m.GetType().GetProperty("Price") != null)
+                        {
+                            <div class="mt-1 fw-semibold">
+                                Ціна: @((m as dynamic).Price?.ToString("C"))
+                            </div>
+                        }
+
+
+                        <div class="mt-auto pt-2">
+                            <a class="stretched-link" asp-page="./Details" asp-route-id="@m.Id">Детальніше</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

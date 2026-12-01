@@ -3,12 +3,68 @@
   "WorkspaceRootPath": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123201528_New_DataAnnotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261123201528_New_DataAnnotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\catalog\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\catalog\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\gamepages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\gamepages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\catalog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\catalog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\catalog\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\catalog\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\wwwroot\\images\\placeholder-poster.svg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:wwwroot\\images\\placeholder-poster.svg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\catalog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\gamepages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\gamepages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\migrations\\20261123201528_new_dataannotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:migrations\\20261123201528_new_dataannotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,14 +79,6 @@
       "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\gamepages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123194847_Update-Database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261123194847_Update-Database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\gamepages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\gamepages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\gamepages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\gamepages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -39,24 +87,12 @@
       "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\gamepages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\gamepages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\gamepages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\migrations\\20261027095348_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:migrations\\20261027095348_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|d:\\programming\\c#\\razor\\volchuk_laba1\\migrations\\20261123194847_update-database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA4CC4DB-DAD6-BEE3-9325-1BD1D44DAD85}|VolchukRazorGames.csproj|solutionrelative:migrations\\20261123194847_update-database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,76 +102,78 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20261123201528_New_DataAnnotations.cs",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123201528_New_DataAnnotations.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261123201528_New_DataAnnotations.cs",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123201528_New_DataAnnotations.cs",
-              "RelativeToolTip": "Migrations\\20261123201528_New_DataAnnotations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T20:15:28.315Z",
-              "EditorCaption": ""
+              "DocumentIndex": 7,
+              "Title": "placeholder-poster.svg",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\wwwroot\\images\\placeholder-poster.svg",
+              "RelativeDocumentMoniker": "wwwroot\\images\\placeholder-poster.svg",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\wwwroot\\images\\placeholder-poster.svg",
+              "RelativeToolTip": "wwwroot\\images\\placeholder-poster.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-30T23:40:56.055Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "20261123194847_Update-Database.cs",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123194847_Update-Database.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261123194847_Update-Database.cs",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123194847_Update-Database.cs",
-              "RelativeToolTip": "Migrations\\20261123194847_Update-Database.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T19:48:47.986Z",
-              "EditorCaption": ""
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Catalog\\Details.cshtml",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Catalog\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:24:33.706Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SeedData.cs",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\SeedData.cs",
-              "RelativeDocumentMoniker": "Models\\SeedData.cs",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\SeedData.cs",
-              "RelativeToolTip": "Models\\SeedData.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAgwB0AAAAkAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T23:02:58.209Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "IdentitySeeder.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\IdentitySeeder.cs",
+              "RelativeToolTip": "IdentitySeeder.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T19:35:55.046Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T23:02:31.021Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ApplicationDbContext.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T22:48:53.615Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Pages\\GamePages\\Edit.cshtml",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Edit.cshtml",
-              "RelativeToolTip": "Pages\\GamePages\\Edit.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T19:34:08.911Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Details.cshtml",
-              "RelativeDocumentMoniker": "Pages\\GamePages\\Details.cshtml",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Details.cshtml",
-              "RelativeToolTip": "Pages\\GamePages\\Details.cshtml",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAC8AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T19:33:41.805Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Delete.cshtml",
               "RelativeDocumentMoniker": "Pages\\GamePages\\Delete.cshtml",
@@ -144,11 +182,133 @@
               "ViewState": "AgIAABgAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-23T19:33:15.082Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-20T12:08:33.986Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-20T12:59:37.532Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Catalog\\Index.cshtml.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Catalog\\Index.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:21:16.338Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\Game.cs",
+              "RelativeDocumentMoniker": "Models\\Game.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\Game.cs",
+              "RelativeToolTip": "Models\\Game.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T09:37:53.831Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:16:43.018Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Catalog\\Index.cshtml",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Catalog\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:21:13.99Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Catalog\\Details.cshtml.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Catalog\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Catalog\\Details.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:26:23.13Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T23:04:00.346Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20261123201528_New_DataAnnotations.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123201528_New_DataAnnotations.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261123201528_New_DataAnnotations.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123201528_New_DataAnnotations.cs",
+              "RelativeToolTip": "Migrations\\20261123201528_New_DataAnnotations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T20:15:28.315Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Create.cshtml",
               "RelativeDocumentMoniker": "Pages\\GamePages\\Create.cshtml",
@@ -157,11 +317,50 @@
               "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-23T19:32:34.768Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\GamePages\\Details.cshtml",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Details.cshtml",
+              "RelativeToolTip": "Pages\\GamePages\\Details.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T19:33:41.805Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\GamePages\\Edit.cshtml",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\GamePages\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T19:34:08.911Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\SeedData.cs",
+              "RelativeDocumentMoniker": "Models\\SeedData.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\SeedData.cs",
+              "RelativeToolTip": "Models\\SeedData.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:35:55.046Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Index.cshtml",
               "RelativeDocumentMoniker": "Pages\\GamePages\\Index.cshtml",
@@ -170,50 +369,37 @@
               "ViewState": "AgIAAC0AAAAAAAAAAAAAAD0AAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-23T16:07:12.147Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\GamePages\\Index.cshtml.cs",
               "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\GamePages\\Index.cshtml.cs",
               "RelativeToolTip": "Pages\\GamePages\\Index.cshtml.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAA5wCcAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T16:04:11.629Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "20261027095348_InitialCreate.cs",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261027095348_InitialCreate.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261027095348_InitialCreate.cs",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261027095348_InitialCreate.cs",
-              "RelativeToolTip": "Migrations\\20261027095348_InitialCreate.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 22,
+              "Title": "20261123194847_Update-Database.cs",
+              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123194847_Update-Database.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261123194847_Update-Database.cs",
+              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Migrations\\20261123194847_Update-Database.cs",
+              "RelativeToolTip": "Migrations\\20261123194847_Update-Database.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-27T09:53:48.871Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T19:48:47.986Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Game.cs",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\Game.cs",
-              "RelativeDocumentMoniker": "Models\\Game.cs",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Models\\Game.cs",
-              "RelativeToolTip": "Models\\Game.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-27T09:37:53.831Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 21,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Index.cshtml",
               "RelativeDocumentMoniker": "Pages\\Index.cshtml",
@@ -222,33 +408,7 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-09-20T13:16:14.739Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-09-20T12:59:37.532Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Programming\\C#\\RAZOR\\Volchuk_Laba1\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-20T12:08:33.986Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             }
           ]
         }

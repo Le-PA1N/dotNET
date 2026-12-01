@@ -13,6 +13,9 @@ namespace VolchukRazorGames.Models
         [Display(Name = "Hour Count")]
         [Range(0, maximum:uint.MaxValue)]
         public int HourCount { get; set; }
+        [Display(Name = "Genre")]
+        [Required]
+        public string Genre { get; set; }
         [DataType(DataType.Date)] // Можна буде поміняти якщо захочеться додати іфнормацію про час, а не тільки дату //
         [Display(Name = "Last Played")]
         public DateTime LastPlayed { get; set; }

@@ -1,0 +1,47 @@
+﻿@page "{id:int}"
+@model VolchukRazorGames.Pages.Catalog.DetailsModel
+@{
+    ViewData["Title"] = Model.Game?.Title ?? "Гра";
+}
+
+
+<a asp-page="./Index" class="btn btn-link ps-0">&larr; До каталогу</a>
+
+
+<div class="row g-4 align-items-start">
+    <div class="col-12 col-md-4 col-lg-3">
+        <img src="~/images/placeholder-poster.svg"
+             alt="Постер @Model.Game?.Title"
+             class="img-fluid rounded shadow-sm"
+             style="object-fit:cover; aspect-ratio:2/3;" />
+    </div>
+    <div class="col">
+        <h1 class="mb-2">@Model.Game?.Title</h1>
+        <div class="text-muted mb-3">@Model.Game?.Genre</div>
+
+
+        <dl class="row">
+            <dt class="col-sm-3">Зіграно востаннє</dt>
+            <dd class="col-sm-9">@Model.Game?.LastPlayed.ToString("yyyy-MM-dd")</dd>
+
+
+            @* Якщо є Price у моделі *@
+            @if (Model.Game?.GetType().GetProperty("Price") != null)
+            {
+                <dt class="col-sm-3">Ціна</dt>
+                <dd class="col-sm-9">@((Model.Game as dynamic).Price?.ToString("C"))</dd>
+            }
+
+
+            @* Якщо є Rating у моделі *@
+            @if (Model.Game?.GetType().GetProperty("AchievementsTotal") != null)
+            {
+                <dt class="col-sm-3">Всього досягнень</dt>
+                <dd class="col-sm-9">@((Model.Game as dynamic).AchievementsTotal)</dd>
+            }
+        </dl>
+
+
+        @* Тут пізніше додамо: фото з БД/файлів, оцінювання, коментарі *@
+    </div>
+</div>

@@ -1,4 +1,7 @@
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using RazorPagesMovie.Data;
+using VolchukRazorGames;
 using VolchukRazorGames.Models;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -6,8 +9,25 @@ var connectionString = builder.Configuration.GetConnectionString("VolchukRazorGa
 
 builder.Services.AddDbContext<VolchukRazorGamesContext>(options => options.UseSqlServer(connectionString));
 
+builder.Services.AddDbContext<ApplicationDbContext>(options => options.UseSqlServer(connectionString));
 // Add services to the container.
 builder.Services.AddRazorPages();
+
+
+//Identity
+builder.Services.AddIdentity<IdentityUser, IdentityRole>(options => { options.SignIn.RequireConfirmedAccount = false; })
+    .AddEntityFrameworkStores<ApplicationDbContext>()
+    .AddDefaultTokenProviders()
+    .AddDefaultUI();
+
+//Amin
+builder.Services.AddAuthorization(options => { options.AddPolicy("RequireAdministratorRole", policy => policy.RequireRole("Admin")); });
+
+builder.Services.AddRazorPages(options =>
+{
+    options.Conventions.AuthorizeFolder("/GamePages", "RequireAdministratorRole");
+});
+
 
 var app = builder.Build();
 
@@ -34,10 +54,16 @@ app.UseHttpsRedirection();
 // активує систему маршрутизації, яка допомагає додатку визначити, який шлях має обробити вхідний запит
 app.UseRouting();
 
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapStaticAssets();
 app.MapRazorPages()
    .WithStaticAssets();
+
+using (var scope = app.Services.CreateScope())
+{
+    await IdentitySeeder.SeedAdminAsync(scope.ServiceProvider, app.Configuration);
+}
 
 app.Run();
